@@ -23,7 +23,7 @@ The tracking can be completed using YOLO_v3 or YOLO_v4 and ReID relies on Kaiyan
 
  - Clone the repository
 ```python
-git clone https://github.com/samihormi/Multi-Camera-Person-Tracking-and-Re-Identification
+git clone https://github.com/thomasconn0501/multi_camera_person_detection_using_yolo.git
 ```
 - Create a project environment
 ```python
